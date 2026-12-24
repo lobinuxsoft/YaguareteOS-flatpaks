@@ -1,1 +1,1 @@
-desktop-v0.30.9
+desktop-v0.31.1
